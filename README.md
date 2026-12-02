@@ -99,7 +99,7 @@ Google Colab already includes most scientific Python packages. The notebook inst
 
 ### Option 1: Google Colab
 
-1. Upload `cpe_recovery_ml_optimization (1).ipynb` to Google Colab.
+1. Upload `cpe_recovery_ml_optimization.ipynb` to Google Colab.
 2. Upload `cpe_extraction_combined_real_dataset.csv` when the notebook prompts for it, or add it to the Colab working directory.
 3. Run the notebook cells **in order**, from the setup section to the final Gradio section.
 4. When the final cell runs, use the Gradio sliders to change pH, extraction time, and agitation speed.
